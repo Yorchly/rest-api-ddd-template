@@ -1,8 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Template.Application.DTOs;
-using Template.Presentation.Factories.Implementations;
+using Template.Presentation.Mappers.Interfaces;
 
-namespace Template.Presentation.Factories.Interfaces;
+namespace Template.Presentation.Mappers.Implementations;
 
 public class ProblemDetailsMapper : IProblemDetailsMapper
 {

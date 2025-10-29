@@ -4,7 +4,7 @@ using System.ComponentModel;
 using Template.Application.DTOs;
 using Template.Application.Services.Interfaces;
 using Template.Domain.Models;
-using Template.Presentation.Factories.Implementations;
+using Template.Presentation.Mappers.Interfaces;
 using Template.Shared.DataStructure.Filters;
 using Template.Shared.DataStructure.Pagination;
 
